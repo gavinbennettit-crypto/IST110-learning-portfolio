@@ -6,7 +6,8 @@ A GitHub Pages portfolio documenting my learning journey through IST 110, with a
 ---
 
 ## Live Site
-> **https://YOUR-USERNAME.github.io/ist110-portfolio**
+> **https://
+gavinbennettit-crypto.github.io/ist110-portfolio**
 
 ---
 
